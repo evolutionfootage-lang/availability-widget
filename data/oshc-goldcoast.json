@@ -19,8 +19,7 @@
   "2026-12-18": "available",
   "2026-12-22": "available",
   "2026-12-23": "available",
-  "2027-01-08": "available",
-  "2027-01-13": "available"
+  "2027-01-08": "available"
  },
  "list": [
   {
@@ -37,13 +36,8 @@
    "label": "Gold Coast",
    "dates": "Fri 8 Jan",
    "hl": false
-  },
-  {
-   "label": "Gold Coast",
-   "dates": "Wed 13 Jan",
-   "hl": false
   }
  ],
  "region": "oshc-goldcoast",
- "updated": "2026-12-02T06:20+10:00"
+ "updated": "2026-12-03T06:18+10:00"
 }

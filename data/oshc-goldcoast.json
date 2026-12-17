@@ -14,7 +14,6 @@
   ]
  ],
  "days": {
-  "2026-12-17": "available",
   "2026-12-18": "available",
   "2026-12-22": "available",
   "2026-12-23": "available",
@@ -23,7 +22,7 @@
  "list": [
   {
    "label": "Gold Coast",
-   "dates": "Thu 17 to Fri 18 Dec",
+   "dates": "Fri 18 Dec",
    "hl": false
   },
   {
@@ -38,5 +37,5 @@
   }
  ],
  "region": "oshc-goldcoast",
- "updated": "2026-12-17T06:18+10:00"
+ "updated": "2026-12-18T06:20+10:00"
 }

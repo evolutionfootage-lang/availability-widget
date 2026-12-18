@@ -14,7 +14,6 @@
   ]
  ],
  "days": {
-  "2026-12-18": "available",
   "2026-12-22": "available",
   "2026-12-23": "available",
   "2027-01-05": "locked",
@@ -26,11 +25,6 @@
   "2027-01-15": "locked"
  },
  "list": [
-  {
-   "label": "Brisbane",
-   "dates": "Fri 18 Dec",
-   "hl": false
-  },
   {
    "label": "Brisbane",
    "dates": "Tue 22 to Wed 23 Dec",
@@ -48,5 +42,5 @@
   }
  ],
  "region": "oshc-brisbane",
- "updated": "2026-12-18T06:20+10:00"
+ "updated": "2026-12-19T06:19+10:00"
 }

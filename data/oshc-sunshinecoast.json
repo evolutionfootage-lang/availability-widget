@@ -14,16 +14,10 @@
   ]
  ],
  "days": {
-  "2026-12-23": "available",
   "2027-01-08": "available",
   "2027-01-14": "waitlist"
  },
  "list": [
-  {
-   "label": "Sunshine Coast",
-   "dates": "Wed 23 Dec",
-   "hl": false
-  },
   {
    "label": "Sunshine Coast",
    "dates": "Fri 8 Jan",
@@ -36,5 +30,5 @@
   }
  ],
  "region": "oshc-sunshinecoast",
- "updated": "2026-12-23T07:24+11:00"
+ "updated": "2026-12-24T07:17+11:00"
 }
